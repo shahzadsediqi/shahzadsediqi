@@ -432,7 +432,7 @@ display: none;}
 
     }
 
-    @media (max-width:480px){
+    @media (max-width:480px){.navRight a{font-size: 1.4rem;}
         .home{padding: 0 50px;
         min-width: auto;}
          .home img{width: 300px;}
@@ -469,4 +469,5 @@ textarea{width: 200px;
 
         
     }
+
 
